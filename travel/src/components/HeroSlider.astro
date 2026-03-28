@@ -1,0 +1,24 @@
+---
+import HeroSlide1 from './HeroSlide1.astro';
+import HeroSlide2 from './HeroSlide2.astro';
+import HeroSlide3 from './HeroSlide3.astro';
+---
+
+
+        <!-- start section -->
+        <section class="p-0 bg-dark-gray">
+            <article class="content">
+                <div id="travel-agency_wrapper" class="rev_slider_wrapper fullscreen-container">
+                    <!-- the ID here will be used in the JavaScript below to initialize the slider -->
+                    <div id="travel-agency-slider" class="rev_slider fullscreenbanner" data-version="5.4.5" >
+                        <!-- BEGIN SLIDES LIST -->
+                        <ul>
+                            <HeroSlide1 />
+                            <HeroSlide2 />
+                            <HeroSlide3 />
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <!-- end section --> 

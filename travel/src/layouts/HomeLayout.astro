@@ -1,0 +1,135 @@
+---
+import HomeHeader from '../components/HomeHeader.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title?: string;
+}
+
+const { title = "Crafto - The Multipurpose HTML5 Template" } = Astro.props;
+---
+
+<!doctype html>
+<html class="no-js" lang="en">
+    <head>
+        <title>{title}</title>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="author" content="ThemeZaa" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <meta name="description" content="Elevate your online presence with Crafto - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 56+ ready demos." />
+        <link rel="shortcut icon" href="images/favicon.png" />
+        <link rel="apple-touch-icon" href="images/apple-touch-icon-57x57.png" />
+        <link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png" />
+        <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" type="text/css" href="revolution/css/settings.css" />
+        <link rel="stylesheet" type="text/css" href="revolution/css/layers.css" />
+        <link rel="stylesheet" type="text/css" href="revolution/css/navigation.css" />
+        <link rel="stylesheet" href="css/vendors.min.css" />
+        <link rel="stylesheet" href="css/icon.min.css" />
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="stylesheet" href="demos/travel-agency/travel-agency.css" />
+    </head>
+    <body data-mobile-nav-style="classic">  
+        <HomeHeader />
+        
+        <slot />
+
+        <Footer />
+
+        <div class="scroll-progress d-none d-xxl-block">
+            <a href="#" class="scroll-top" aria-label="scroll">
+                <span class="scroll-text">Scroll</span><span class="scroll-line"><span class="scroll-point"></span></span>
+            </a>
+        </div>
+
+        <script type="text/javascript" src="js/jquery.js"></script>
+        <script type="text/javascript" src="js/vendors.min.js"></script>
+        <script type="text/javascript" src="js/vendors/anime.min.js"></script>
+        <script type="text/javascript" src="js/main.js"></script>
+        <script type="text/javascript" src="revolution/js/jquery.themepunch.tools.min.js"></script>
+        <script type="text/javascript" src="revolution/js/jquery.themepunch.revolution.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.actions.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.carousel.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.kenburn.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.layeranimation.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.migration.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.navigation.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.parallax.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.slideanims.min.js"></script>
+        <script type="text/javascript" src="revolution/js/extensions/revolution.extension.video.min.js"></script>
+        <script is:inline>
+            var revapi1;
+            jQuery(document).ready(function($) {
+                revapi1 = $("#travel-agency-slider").show().revolution({
+                    sliderType: "standard",
+                    sliderLayout: "fullscreen",
+                    dottedOverlay: "none",
+                    delay: 9000,
+                    navigation: {
+                        keyboardNavigation: "on",
+                        keyboard_direction: "horizontal",
+                        mouseScrollNavigation: "off",
+                        mouseScrollReverse: "default",
+                        onHoverStop: "on",
+                        arrows: {
+                            enable: true,
+                            style: "Mendoza",
+                            hide_onmobile: true,
+                            hide_under: 992,
+                            hide_onleave: true,
+                            hide_delay: 0,
+                            hide_delay_mobile: 0,
+                            tmp: '<div class="tp-arr-allwrapper"><div class="tp-arr-imgholder"><div class="tp-arr-imgholder2"></div></div><div class="tp-arr-titleholder">{{title}}</div></div>',
+                            left: { h_align: "left", v_align: "center", h_offset: 30, v_offset: 0 },
+                            right: { h_align: "right", v_align: "center", h_offset: 30, v_offset: 0 }
+                        },
+                        bullets: {
+                            enable: true,
+                            hide_onmobile: true,
+                            hide_under: 992,
+                            style: "digital-dots",
+                            hide_onleave: true,
+                            hide_delay: 0,
+                            hide_delay_mobile: 0,
+                            direction: "horizontal",
+                            h_align: "center",
+                            v_align: "bottom",
+                            space: 15,
+                            h_offset: 0,
+                            v_offset: 35
+                        }
+                    },
+                    viewPort: { enable: true, outof: "pause", visible_area: "100%", presize: true },
+                    responsive: { levels: [1, 1024, 1242, 1920, 3840], mqa_transforms: "off", mqa_force: "off" },
+                    parallax: { type: "scroll", origo: "slidercenter", speed: 2000, levels: [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 70, 80, 90, 100] },
+                    shadow: 0,
+                    spinner: "off",
+                    stopLoop: "off",
+                    stopAfterLoops: -1,
+                    stopAtSlide: -1,
+                    shuffle: "off",
+                    autoHeight: "off",
+                    fullScreenAutoWidth: "off",
+                    fullScreenAlignForce: "off",
+                    fullScreenOffsetContainer: ".header-with-topbar",
+                    fullScreenOffset: "",
+                    disableProgressBar: "on",
+                    hideSliderOnLeave: false,
+                    hideThumbsOnMobile: "off",
+                    hideNavDelayOnMobile: 1500,
+                    hideBulletsOnMobile: "off",
+                    hideArrowsOnMobile: "off",
+                    hideThumbsUnderResolution: 0,
+                    debugMode: false
+                });
+            });
+        </script>
+        
+        <script is:inline src="/js/translations.js"></script>
+        <script is:inline src="/js/i18n.js"></script>
+    </body>
+</html>

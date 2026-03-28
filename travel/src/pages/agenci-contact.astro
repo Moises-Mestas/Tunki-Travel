@@ -1,0 +1,488 @@
+<!doctype html>
+<html class="no-js" lang="en">
+    <head>
+        <title>Tumi Travel - Contacto</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="author" content="ThemeZaa">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <meta name="description" content="Elevate your online presence with Crafto - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 56+ ready demos.">
+        <link rel="shortcut icon" href="images/favicon.png">
+        <link rel="apple-touch-icon" href="images/apple-touch-icon-57x57.png">
+        <link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
+        <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="css/vendors.min.css"/>
+        <link rel="stylesheet" href="css/icon.min.css"/>
+        <link rel="stylesheet" href="css/style.css"/>
+        <link rel="stylesheet" href="css/responsive.css"/>
+        <link rel="stylesheet" href="demos/travel-agency/travel-agency.css" />
+
+        <style>
+            @keyframes tumiSlideIn {
+                from { opacity: 0; transform: translateY(20px) scale(.96); }
+                to   { opacity: 1; transform: translateY(0)    scale(1);   }
+            }
+        </style>
+    </head>
+    <body data-mobile-nav-style="classic">  
+
+<!-- ========== HEADER ========== -->
+<header class="header-with-topbar" style="position: fixed; top: 0; width: 100%; z-index: 9999;">
+    <div class="header-top-bar top-bar-light bg-white md-border-bottom border-color-transparent-dark-very-light disable-fixed">
+        <div class="container-fluid">
+            <div class="row h-45px align-items-center m-0">
+                <div class="col-xl-6 col-lg-8 justify-content-center justify-content-lg-start">
+                </div>
+                <div class="col-xl-6 col-lg-4 text-end d-none d-lg-flex">
+                    <a href="tel:02228899900" class="widget fs-15 text-dark-gray text-dark-gray-hover"><i class="feather icon-feather-phone-call text-base-color"></i> 0222 8899900</a>
+                    <div class="widget fs-15 ms-30px text-dark-gray d-none d-xl-inline-block">
+                        <i class="feather icon-feather-map-pin text-base-color"></i> 
+                        <span data-i18n="header_address">Broadway, Piso 24, San Francisco</span>
+                    </div> 
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+<nav class="navbar navbar-expand-lg header-transparent border-bottom border-color-transparent-dark-very-light disable-fixed" style="background: radial-gradient(circle, #C8A131 0%, #FFEDAB 200%); min-height: 100px;">        
+    <div class="container-fluid px-3 px-lg-4 align-items-center d-flex flex-nowrap">
+        
+        <a class="navbar-brand d-flex align-items-center p-0 logo-container" href="/">
+            <img src="/images/imagesPage/logoficial.png" alt="Tunki Travel Logo" class="logo-tunki">
+        </a>
+
+        <div class="d-flex align-items-center order-lg-3 ms-auto botones-derecha">
+            <button id="lang-toggle" onclick="window.switchLang()" class="btn-lang fw-600 text-dark-gray d-flex align-items-center justify-content-center me-2 me-lg-3" style="background: transparent; border: 2px solid rgba(0,0,0,0.1); border-radius: 5px; cursor: pointer; height: 35px; width: 45px; font-size: 14px; flex-shrink: 0; transition: all 0.3s ease;">
+                EN
+            </button>
+            
+            <div class="header-icon me-2 me-lg-3" style="flex-shrink: 0;">
+                <div class="header-push-button icon">
+                    <div class="push-button"><span></span><span></span><span></span><span></span></div>
+                </div>
+            </div>  
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation" style="flex-shrink: 0;">
+                <span class="navbar-toggler-line"></span>
+                <span class="navbar-toggler-line"></span>
+                <span class="navbar-toggler-line"></span>
+                <span class="navbar-toggler-line"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center order-lg-2" id="navbarNav"> 
+            <ul class="navbar-nav alt-font text-uppercase gap-2 gap-lg-4" style="margin-right: 100px;">
+                <li class="nav-item"><a href="/" class="nav-link" data-i18n="nav_home">Inicio</a></li>
+                <li class="nav-item"><a href="/agency-about" class="nav-link" data-i18n="nav_about">Sobre Nosotros</a></li>
+                <li class="nav-item dropdown dropdown-with-icon">
+                    <a href="/tours-agency" class="nav-link" data-i18n="nav_destinations">Destinos</a>
+                    <i class="fa-solid fa-angle-down dropdown-toggle" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false"></i>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                        <li>
+                            <a href="/tours-agency">
+                                <img src="/images/imagesPage/MachuPicchu2.png" alt="">
+                                <div class="submenu-icon-content">Cuzco <p data-i18n="nav_cuzco_destinations">4 Destinos</p></div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/tours-agency">
+                                <img src="/images/imagesPage/CatarataDuende.png" alt="">
+                                <div class="submenu-icon-content">Convención <p data-i18n="nav_convencion_destinations">6 Destinos</p></div>
+                            </a>
+                        </li>
+                        <li><a href="/tours-agency" class="btn btn-dark-gray btn-round-edge btn-box-shadow align-self-center text-center text-white" data-i18n="nav_packages">Paquetes Turísticos</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="/agency-review" class="nav-link" data-i18n="nav_esnna">ESNNA</a></li>
+                <li class="nav-item"><a href="/agency-blog" class="nav-link" data-i18n="nav_blog">Blog de viajes</a></li>
+                <li class="nav-item"><a href="/agenci-contact" class="nav-link" data-i18n="nav_contact">Contacto</a></li>
+            </ul>
+        </div>
+        
+    </div>
+</nav>
+
+
+
+
+    <div class="push-menu push-menu-style-1 p-35px bg-white">
+        <span class="close-menu text-white bg-dark-gray"><i class="fa-solid fa-xmark"></i></span>
+        <div class="text-center push-menu-wrapper text-dark-gray">
+            <div class="w-100">
+                <img src="/images/imagesPage/logoficial.2.png" class="mb-20" alt="Logo" />
+                <h3 class="fw-600 mb-0 alt-font ls-minus-1px lh-38" data-i18n="push_menu_title">La agencia de viajes líder mundial</h3>
+            </div>
+            <div class="row align-items-center justify-content-center mt-20 mb-20 row-cols-3 gutter-very-small instagram-follow-api position-relative">
+                <div class="col instafeed-grid mb-10px"><figure><img src="/images/imagesPage/MachuPicchu2.png" alt=""></figure></div>  
+                <div class="col instafeed-grid mb-10px"><figure><img src="/images/imagesPage/CatarataDuende.png" alt=""></figure></div>
+                <div class="col instafeed-grid mb-10px"><figure><img src="/images/imagesPage/LagunaHumantay.png" alt=""></figure></div>
+            </div>
+            <div class="col-12 text-center newsletter-style-02 position-relative mb-20"> 
+                <span class="fs-18 w-80 mx-auto text-extra-dark-gray d-inline-block mb-25px" data-i18n="push_menu_updates">Recibe actualizaciones</span>
+                <form action="#" method="post" class="position-relative w-100">
+                    <input class="border-radius-5px bg-white w-100 form-control" type="email" placeholder="Correo electrónico" data-i18n-placeholder="push_menu_email_placeholder">
+                    <button class="btn submit"><i class="icon feather icon-feather-mail"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- ========== SLIDER ========== -->
+<section class="p-0 ipad-top-space-margin position-relative overflow-hidden">
+    <div class="swiper swiper-pagination-style-01 magic-cursor" data-slider-options='{ "slidesPerView": 1, "loop": true, "pagination": { "el": ".swiper-pagination", "clickable": true }, "navigation": { "nextEl": ".slider-navigation-next", "prevEl": ".slider-navigation-prev" }, "autoplay": { "delay": 4000, "disableOnInteraction": false }, "keyboard": { "enabled": true, "onlyInViewport": true }, "effect": "slide" }'>
+        <div class="swiper-wrapper">
+            <div class="swiper-slide page-title-button-style cover-background position-relative top-space-padding md-pt-20px" style="background-image: url('/images/imagesPage/fondo1.jpeg')">
+                <div class="position-absolute h-100 w-100 top-0 start-0" style="background-color: rgba(0, 51, 102, 0.6); z-index: 1;"></div>
+                <div class="container position-relative" style="z-index: 2;">
+                    <div class="row align-items-center justify-content-center one-half-screen">
+                        <div class="col-lg-6 col-md-8 text-center page-title-extra-large" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                            <h1 class="mb-0 text-white alt-font ls-minus-2px text-uppercase fw-600 text-shadow-double-large" data-i18n="contact_slide1_title">¿Listo para tu próxima aventura?</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide page-title-button-style cover-background position-relative top-space-padding md-pt-20px" style="background-image: url('/images/imagesPage/fondo2.jpg')">
+                <div class="position-absolute h-100 w-100 top-0 start-0" style="background-color: rgba(0, 51, 102, 0.6); z-index: 1;"></div>
+                <div class="container position-relative" style="z-index: 2;">
+                    <div class="row align-items-center justify-content-center one-half-screen">
+                        <div class="col-lg-6 col-md-8 text-center page-title-extra-large" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                            <h1 class="mb-0 text-white alt-font ls-minus-2px text-uppercase fw-600 text-shadow-double-large" data-i18n="contact_slide2_title">Estamos aquí para ayudarte a planificar</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide page-title-button-style cover-background position-relative top-space-padding md-pt-20px" style="background-image: url('/images/imagesPage/fondo3.jpeg')">
+                <div class="position-absolute h-100 w-100 top-0 start-0" style="background-color: rgba(0, 51, 102, 0.6); z-index: 1;"></div>
+                <div class="container position-relative" style="z-index: 2;">
+                    <div class="row align-items-center justify-content-center one-half-screen">
+                        <div class="col-lg-6 col-md-8 text-center page-title-extra-large" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                            <h1 class="mb-0 text-white alt-font ls-minus-2px text-uppercase fw-600 text-shadow-double-large" data-i18n="contact_slide3_title">Contáctanos y comienza tu viaje hoy</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets"></div>
+    </div>
+</section>
+
+<!-- ========== SECCIÓN DE CONTACTO ========== -->
+<section class="bg-very-light-gray position-relative">
+    <div class="container">
+        <div class="row align-items-center mt-2">
+            <div class="col-lg-3 d-md-flex d-lg-inline-block md-mb-50px" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                
+                <div class="mb-60px w-100 md-w-30 sm-w-50 xs-w-100 md-mb-30px sm-mb-40px float-start text-center text-sm-start">
+                    <span class="d-block alt-font fs-22 fw-500 text-dark-gray ls-minus-05px mb-5px text-white" data-i18n="contact_call_title">Llámanos directamente</span>
+                    <div class="w-100 d-block mb-10px">
+                        <a href="tel:1800222000" class="text-white">1-800-222-000</a><br>
+                        <a href="tel:1800222002" class="text-white">1-800-222-002</a>
+                    </div>
+                    <a href="tel:1800222000" class="btn btn-link-gradient expand btn-extra-large text-base-color text-base-color-hover ls-0px" data-i18n="contact_call_btn">Llámanos hoy<span class="bg-base-color"></span></a>
+                </div>
+
+                <div class="mb-60px w-100 md-w-40 sm-w-50 xs-w-100 md-mb-30px sm-mb-40px float-start text-center text-sm-start">
+                    <span class="d-block alt-font fs-22 fw-500 text-dark-gray ls-minus-05px mb-5px text-white" data-i18n="contact_stay_title">Mantente en contacto</span>
+                    <p class="w-100 mb-10px mx-auto mx-sm-0 text-white" data-i18n="contact_address_info">401 Broadway, Piso 24,<br>Orchard View, Londres</p>
+                    <a href="https://maps.google.com/maps?ll=-37.805688,144.962312&z=17&t=m&hl=en-US&gl=IN&mapclient=embed&cid=13153204942596594449" target="_blank" class="btn btn-link-gradient expand btn-extra-large text-base-color text-base-color-hover ls-0px" data-i18n="contact_map_btn">Mapa de ubicación<span class="bg-base-color"></span></a>
+                </div>
+
+                <div class="md-w-30 w-100 sm-w-100 sm-clear-both text-center text-sm-start float-start">
+                    <span class="d-block alt-font fs-22 fw-500 text-dark-gray ls-minus-05px mb-5px text-white" data-i18n="contact_support_title">¿Necesitas soporte?</span>
+                    <div><a href="mailto:moisesjoaquin44@gmail.com" class="text-white">moisesjoaquin44@gmail.com</a></div>
+                    <div class="mb-10px"><a href="https://wa.me/51965645314" target="_blank" class="text-white">+51 965 645 314</a></div>
+                    <a href="mailto:moisesjoaquin44@gmail.com" class="btn btn-link-gradient expand btn-extra-large text-base-color text-base-color-hover ls-0px" data-i18n="contact_support_btn">Soporte<span class="bg-base-color"></span></a>
+                </div>
+            </div>
+
+            <div class="col-lg-9" data-anime='{ "translateY": [0, 0], "opacity": [0,1], "duration": 1200, "delay": 100, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                <div class="row row-cols-1 row-cols-md-2 border-radius-6px overflow-hidden box-shadow-double-large m-0">
+                    <div class="col cover-background sm-h-550px xs-h-450px" style="background-image: url('/images/imagesPage/410x745.jpeg')"></div>
+                    <div class="col contact-form-style-03 bg-white p-70px lg-p-35px">
+                        <h3 class="fw-600 alt-font text-dark-gray ls-minus-1px mb-25px" data-i18n="contact_form_title">Ponte en contacto con nosotros.</h3>
+
+                        <!-- ===== FORMULARIO MODIFICADO ===== -->
+                        <form id="contactForm" onsubmit="return false;">
+                            <div class="position-relative form-group mb-10px">
+                                <span class="form-icon"><i class="bi bi-emoji-smile"></i></span>
+                                <input id="cf-name" class="ps-0 border-radius-0px border-color-extra-medium-gray form-control required"
+                                       type="text" name="name" placeholder="¿Cuál es tu nombre?*"
+                                       data-i18n-placeholder="contact_form_name" />
+                            </div>
+                            <div class="position-relative form-group mb-10px">
+                                <span class="form-icon"><i class="bi bi-envelope"></i></span>
+                                <input id="cf-email" class="ps-0 border-radius-0px border-bottom border-color-extra-medium-gray form-control"
+                                       type="email" name="email" placeholder="Ingresa tu correo electrónico"
+                                       data-i18n-placeholder="contact_form_email" />
+                            </div>
+                            <div class="position-relative form-group mb-10px">
+                                <span class="form-icon"><i class="bi bi-telephone"></i></span>
+                                <input id="cf-phone" class="ps-0 border-radius-0px border-bottom border-color-extra-medium-gray form-control"
+                                       type="tel" name="phone" placeholder="Ingresa tu número de teléfono"
+                                       data-i18n-placeholder="contact_form_phone" />
+                            </div>
+                            <div class="position-relative form-group form-textarea mt-15px mb-10px xs-mb-0"> 
+                                <textarea id="cf-comment" class="ps-0 border-radius-0px border-bottom border-color-extra-medium-gray form-control"
+                                          name="comment" placeholder="Describe tu tour" rows="3"
+                                          data-i18n-placeholder="contact_form_comment"></textarea>
+                                <span class="form-icon"><i class="bi bi-chat-square-dots"></i></span>
+                                <button class="btn btn-medium btn-dark-gray btn-box-shadow btn-round-edge mt-30px"
+                                        type="button" onclick="tumiOpenModal()"
+                                        data-i18n="contact_form_send">Enviar mensaje</button>
+                                <div class="form-results mt-20px d-none"></div>
+                                <p class="fs-14 lh-22 mt-20px mb-0" data-i18n="contact_form_privacy">
+                                    Estamos comprometidos a proteger tu privacidad. Nunca recopilaremos información sobre ti.
+                                </p>
+                            </div>
+                        </form>
+                        <!-- ===== FIN FORMULARIO ===== -->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== MODAL DE ELECCIÓN ========== -->
+<div id="tumiModal" style="display:none; position:fixed; inset:0; z-index:99999;
+     background:rgba(0,0,0,.55); backdrop-filter:blur(4px);
+     align-items:center; justify-content:center;">
+    <div style="background:#fff; border-radius:16px; padding:40px 36px; max-width:420px;
+                width:90%; box-shadow:0 24px 60px rgba(0,0,0,.25); text-align:center;
+                animation: tumiSlideIn .3s ease;">
+
+        <h4 style="font-weight:700; color:#1a1a1a; margin-bottom:8px; font-size:1.35rem;">
+            ¿Cómo quieres enviar tu mensaje?
+        </h4>
+        <p style="color:#666; font-size:.9rem; margin-bottom:32px;">
+            Elige el canal y te redirigiremos automáticamente.
+        </p>
+
+        <!-- Botón WhatsApp -->
+        <button onclick="tumiSendWhatsApp()"
+                style="display:flex; align-items:center; justify-content:center; gap:12px;
+                       width:100%; padding:14px 20px; border-radius:50px; border:none;
+                       background:linear-gradient(135deg,#25D366,#128C7E); color:#fff;
+                       font-size:1rem; font-weight:600; cursor:pointer; margin-bottom:14px;
+                       transition:transform .15s, box-shadow .15s;
+                       box-shadow:0 4px 18px rgba(37,211,102,.4);"
+                onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(37,211,102,.5)'"
+                onmouseout="this.style.transform='';this.style.boxShadow='0 4px 18px rgba(37,211,102,.4)'">
+            <svg width="22" height="22" viewBox="0 0 32 32" fill="white">
+                <path d="M16 3C9.373 3 4 8.373 4 15c0 2.385.668 4.607 1.81 6.5L4 29l7.75-1.781A11.944 11.944 0 0016 28c6.627 0 12-5.373 12-12S22.627 3 16 3zm0 22a9.944 9.944 0 01-5.09-1.39l-.36-.21-4.6 1.057 1.1-4.47-.235-.368A9.953 9.953 0 016 15c0-5.514 4.486-10 10-10s10 4.486 10 10-4.486 10-10 10zm5.47-7.47c-.3-.15-1.77-.87-2.04-.97s-.47-.15-.67.15-.77.97-.94 1.17-.35.22-.65.07c-1.89-.945-3.13-1.686-4.37-3.82-.33-.57.33-.53.945-1.76.105-.22.053-.41-.03-.57-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.075-.79.37s-1.04 1.015-1.04 2.475 1.065 2.873 1.213 3.073c.15.2 2.093 3.193 5.073 4.482.71.306 1.263.49 1.694.627.713.227 1.362.195 1.875.118.571-.085 1.77-.723 2.018-1.42.25-.7.25-1.298.175-1.42-.073-.12-.27-.195-.57-.345z"/>
+            </svg>
+            Enviar por WhatsApp
+        </button>
+
+        <!-- Botón Gmail -->
+        <button onclick="tumiSendGmail()"
+                style="display:flex; align-items:center; justify-content:center; gap:12px;
+                       width:100%; padding:14px 20px; border-radius:50px; border:none;
+                       background:linear-gradient(135deg,#EA4335,#C5221F); color:#fff;
+                       font-size:1rem; font-weight:600; cursor:pointer; margin-bottom:20px;
+                       transition:transform .15s, box-shadow .15s;
+                       box-shadow:0 4px 18px rgba(234,67,53,.4);"
+                onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(234,67,53,.5)'"
+                onmouseout="this.style.transform='';this.style.boxShadow='0 4px 18px rgba(234,67,53,.4)'">
+            <svg width="22" height="22" viewBox="0 0 32 32" fill="white">
+                <path d="M26 6H6a2 2 0 00-2 2v16a2 2 0 002 2h20a2 2 0 002-2V8a2 2 0 00-2-2zm0 2l-10 7L6 8h20zM6 24V10.5l10 7 10-7V24H6z"/>
+            </svg>
+            Enviar por Gmail
+        </button>
+
+        <button onclick="tumiCloseModal()"
+                style="background:none; border:none; color:#999; font-size:.85rem;
+                       cursor:pointer; text-decoration:underline;">
+            Cancelar
+        </button>
+    </div>
+</div>
+<!-- ========== FIN MODAL ========== -->
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-light-gray pb-40px">
+    <div class="container">
+        <div class="row mb-2 md-mb-4 overlap-section" data-anime='{ "el": "childs", "translateY": [-15, 0], "scale": [0.5, 1], "opacity": [0,1], "duration": 800, "delay": 300, "staggervalue": 300, "easing": "easeOutQuad" }'>
+            <div class="col-12 text-center">
+                <img class="img-tumi-small" src="" alt="" />
+            </div>
+        </div>
+    </div>
+    <div class="row justify-content-center mb-6 md-mb-8 xs-mb-40px">
+        <div class="col-xl-6 col-lg-8 col-md-10 text-center last-paragraph-no-margin">
+            <h2 class="text-white alt-font fw-600 mb-40px mx-auto w-90 ls-minus-2px" data-i18n="footer_newsletter_title">¡Recibe increíbles ofertas de viaje en tu correo!</h2>
+            <div class="d-inline-block w-100 newsletter-style-03 position-relative mb-30px">
+                <form action="email-templates/subscribe-newsletter.php" method="post" class="position-relative w-100">
+                    <input class="input-large bg-white border-color-transparent w-100 border-radius-100px box-shadow-extra-large form-control required" type="email" name="email" placeholder="Ingresa tu correo electrónico" data-i18n-placeholder="footer_newsletter_placeholder" />
+                    <input type="hidden" name="redirect" value="">
+                    <button class="btn btn-large text-white ls-0px left-icon submit fw-600" aria-label="submit"><i class="icon feather icon-feather-mail icon-small text-white"></i><span data-i18n="footer_subscribe">Suscribirse</span></button>
+                    <div class="form-results border-radius-100px pt-10px pb-10px ps-15px pe-15px fs-16 mt-10px w-100 z-index-1 text-center position-absolute d-none"></div>
+                </form>
+            </div>
+            <p class="fs-16 lh-normal text-black"><span data-i18n="footer_privacy_text">Estamos comprometidos a proteger tu</span> <a href="#" class="text-decoration-line-bottom text-white" data-i18n="footer_privacy_link">política de privacidad.</a></p>
+        </div>
+    </div>
+    <div class="row align-items-center justify-content-center mb-40px g-0 row-cols-3 row-cols-md-6 row-cols-sm-3 instagram-follow-api position-relative">
+        <div class="col instafeed-grid">
+            <figure class="border-radius-0px"><a href="https://www.instagram.com" target="_blank"><img src="/images/imagesPage/VinoBorde.png" class="insta-image" alt=""><span class="insta-icon"><i class="fa-brands fa-instagram"></i></span></a></figure>
+        </div>  
+        <div class="col instafeed-grid">
+            <figure class="border-radius-0px"><a href="https://www.instagram.com" target="_blank"><img src="/images/imagesPage/valleSagradoBorde.png" class="insta-image" alt=""><span class="insta-icon"><i class="fa-brands fa-instagram"></i></span></a></figure>
+        </div>
+        <div class="col instafeed-grid">
+            <figure class="border-radius-0px"><a href="https://www.instagram.com" target="_blank"><img src="/images/imagesPage/MachuBorde.png" class="insta-image" alt=""><span class="insta-icon"><i class="fa-brands fa-instagram"></i></span></a></figure>
+        </div>
+        <div class="col instafeed-grid">
+            <figure class="border-radius-0px"><a href="https://www.instagram.com" target="_blank"><img src="/images/imagesPage/CuerdasBorde.png" class="insta-image" alt=""><span class="insta-icon"><i class="fa-brands fa-instagram"></i></span></a></figure>
+        </div>
+        <div class="col instafeed-grid">
+            <figure class="border-radius-0px"><a href="https://www.instagram.com" target="_blank"><img src="/images/imagesPage/GallitoBorde.png" class="insta-image" alt=""><span class="insta-icon"><i class="fa-brands fa-instagram"></i></span></a></figure>
+        </div>
+        <div class="col instafeed-grid">
+            <figure class="border-radius-0px"><a href="https://www.instagram.com" target="_blank"><img src="/images/imagesPage/ArcoirisBorde.png" class="insta-image" alt=""><span class="insta-icon"><i class="fa-brands fa-instagram"></i></span></a></figure>
+        </div> 
+        <div class="absolute-middle-center z-index-1 w-auto">
+            <a href="https://www.instagram.com" target="_blank" class="btn btn-medium btn-switch-text btn-white btn-round-edge fw-600 ls-0px left-icon btn-box-shadow instagram-button">
+                <span>
+                    <span><i class="fa-brands fa-instagram text-base-color fs-20"></i></span>
+                    <span class="btn-double-text" data-i18n="footer_instagram_btn" data-text="crafto instagram">Tumi Travel Instagram</span> 
+                </span>
+            </a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-xl-3 col-sm-6 text-center text-sm-start last-paragraph-no-margin fs-15 text-white order-3 order-md-1"> 
+                <p>&copy; <span data-i18n="footer_copyright">Copyright 2025</span> <a href="/" class="text-white text-decoration-line-bottom fw-600">Tumi Travel</a></p>
+            </div>
+            <div class="col-xl-6 text-center lg-mt-10px sm-mt-0 sm-mb-15px order-1 order-xl-2 order-md-3"> 
+                <ul class="footer-navbar"> 
+                    <li class="nav-item"><a href="/agency-about" class="nav-link text-white" data-i18n="nav_about">Nosotros</a></li>
+                    <li class="nav-item"><a href="/agency-destination" class="nav-link text-white" data-i18n="nav_destinations">Destinos</a></li>
+                    <li class="nav-item"><a href="/tours-agency" class="nav-link text-white" data-i18n="nav_tours">Tours</a></li>
+                    <li class="nav-item"><a href="/agency-review" class="nav-link text-white" data-i18n="nav_reviews">Reseñas</a></li>
+                    <li class="nav-item"><a href="/agency-blog" class="nav-link text-white" data-i18n="nav_blog">Blog</a></li>
+                    <li class="nav-item"><a href="/agenci-contact" class="nav-link text-white" data-i18n="nav_contact">Contacto</a></li>
+                    <li class="nav-item"><a href="/agency-contact" class="nav-link text-white" data-i18n="nav_">Términos y condiciones</a></li>
+                    <li class="nav-item"><a href="/agenci-contact" class="nav-link text-white" data-i18n="nav_">Protección de datos</a></li>
+                </ul>
+            </div>
+            <div class="col-xl-3 col-sm-6 position-relative text-center text-sm-end elements-social social-text-style-08 order-2 order-xl-3 xs-mb-10px"> 
+                <ul class="small-icon text-white">
+                    <li><a class="facebook" href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f text-white"></i></a></li>
+                    <li><a class="dribbble" href="http://www.dribbble.com" target="_blank"><i class="fa-brands fa-dribbble text-white"></i></a></li>
+                    <li><a class="twitter" href="http://www.twitter.com" target="_blank"><i class="fa-brands fa-twitter text-white"></i></a></li>  
+                    <li><a class="instagram" href="http://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram text-white"></i></a></li> 
+                </ul>  
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="scroll-progress d-none d-xxl-block">
+    <a href="#" class="scroll-top" aria-label="scroll">
+        <span class="scroll-text">Scroll</span><span class="scroll-line"><span class="scroll-point"></span></span>
+    </a>
+</div>
+
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/vendors.min.js"></script>
+<script type="text/javascript" src="js/main.js"></script>
+<script is:inline src="/js/translations.js"></script>
+<script is:inline src="/js/i18n.js"></script>
+
+<script is:inline>
+        var TUMI_WHATSAPP = "51965645314";
+        var TUMI_EMAIL    = "moisesjoaquin44@gmail.com";
+
+        function tumiOpenModal() {
+            var nameInput = document.getElementById('cf-name');
+            if (!nameInput || !nameInput.value.trim()) {
+                alert('Por favor ingresa tu nombre antes de continuar.');
+                if (nameInput) nameInput.focus();
+                return;
+            }
+            var modal = document.getElementById('tumiModal');
+            if (!modal) return;
+            modal.style.display = 'flex';
+        }
+
+        function tumiCloseModal() {
+            var modal = document.getElementById('tumiModal');
+            if (modal) modal.style.display = 'none';
+        }
+
+        document.addEventListener('click', function(e) {
+            var modal = document.getElementById('tumiModal');
+            if (modal && e.target === modal) tumiCloseModal();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') tumiCloseModal();
+        });
+
+        function tumiGetFormData() {
+            return {
+                name   : (document.getElementById('cf-name').value    || '').trim(),
+                email  : (document.getElementById('cf-email').value   || '').trim(),
+                phone  : (document.getElementById('cf-phone').value   || '').trim(),
+                comment: (document.getElementById('cf-comment').value || '').trim()
+            };
+        }
+
+        function tumiSendWhatsApp() {
+            var d = tumiGetFormData();
+            var text =
+                '👋 *Nuevo contacto desde la web - Tumi Travel*\n\n' +
+                '🙋 *Nombre:* '  + d.name    + '\n' +
+                (d.email   ? '📧 *Correo:* '    + d.email   + '\n' : '') +
+                (d.phone   ? '📞 *Teléfono:* '  + d.phone   + '\n' : '') +
+                (d.comment ? '📝 *Consulta:* '  + d.comment + '\n' : '');
+
+            window.open('https://wa.me/' + TUMI_WHATSAPP + '?text=' + encodeURIComponent(text), '_blank');
+            tumiCloseModal();
+            tumiResetForm();
+        }
+
+        function tumiSendGmail() {
+            var d = tumiGetFormData();
+            var subject = 'Consulta de ' + d.name + ' - Tumi Travel';
+            var body =
+                'Nombre: '    + d.name    + '\n' +
+                'Correo: '    + d.email   + '\n' +
+                'Teléfono: '  + d.phone   + '\n\n' +
+                'Consulta:\n' + d.comment;
+
+            var url = 'https://mail.google.com/mail/?view=cm' +
+                '&to='   + encodeURIComponent(TUMI_EMAIL) +
+                '&su='   + encodeURIComponent(subject) +
+                '&body=' + encodeURIComponent(body);
+
+            window.open(url, '_blank');
+            tumiCloseModal();
+            tumiResetForm();
+        }
+
+        function tumiResetForm() {
+            var ids = ['cf-name', 'cf-email', 'cf-phone', 'cf-comment'];
+            ids.forEach(function(id) {
+                var el = document.getElementById(id);
+                if (el) el.value = '';
+            });
+        }
+
+        window.tumiOpenModal    = tumiOpenModal;
+        window.tumiCloseModal   = tumiCloseModal;
+        window.tumiSendWhatsApp = tumiSendWhatsApp;
+        window.tumiSendGmail    = tumiSendGmail;
+    </script>
+
+    </body>
+</html>

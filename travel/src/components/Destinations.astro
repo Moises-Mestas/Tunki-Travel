@@ -1,0 +1,357 @@
+<section class="pt-3">
+    <div class="container">
+        <div class="row justify-content-center mb-3">
+            <div class="col-lg-6 text-center"
+                data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                <span class="fw-500 text-base-color text-uppercase d-inline-block" data-i18n="dest_subtitle">Experiencias auténticas</span>
+                <h2 class="alt-font fw-600 text-dark-gray ls-minus-2px" data-i18n="dest_title">Destinos principales</h2>
+            </div>
+        </div>
+
+        <div class="container overlap-gap-section">
+
+            <div id="view-destinations" class="row justify-content-center g-4">
+                <div class="col-12 col-md-6">
+                    <div class="destination-card overflow-hidden border-radius-6px box-shadow-large position-relative"
+                         onclick="showTours('cuzco')">
+                        <div class="position-relative" style="height: 420px; overflow: hidden;">
+                            <img src="/images/imagesPage/Tours2.png" alt="Cuzco">
+                            <div class="dest-overlay position-absolute w-100 h-100 top-0 left-0"></div>
+                            <div class="position-absolute bottom-0 w-100 text-white text-center pb-30px">
+                                <h2 class="fw-700 fs-38 mb-5px dest-title" data-i18n="tour_region_cuzco">Cuzco</h2>
+                                <span class="fs-14 fw-500 text-uppercase dest-subtitle" data-i18n="tour_region_cuzco_sub">4 Destinos disponibles</span>
+                            </div>
+                            <div class="destination-hover-overlay position-absolute top-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                            <a href="/tours-agency" class="explore-btn text-white fw-600 fs-16 text-decoration-none" data-i18n="tour_explore_btn">
+                                Explorar tours
+                            </a>                            
+                        </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="destination-card overflow-hidden border-radius-6px box-shadow-large position-relative"
+                         onclick="showTours('convencion')">
+                        <div class="position-relative" style="height: 420px; overflow: hidden;">
+                            <img src="/images/imagesPage/Tours7.png" alt="Convención">
+                            <div class="dest-overlay position-absolute w-100 h-100 top-0 left-0"></div>
+                            <div class="position-absolute bottom-0 w-100 text-white text-center pb-30px">
+                                <h2 class="fw-700 fs-38 mb-5px dest-title" data-i18n="tour_region_convencion">Convención</h2>
+                                <span class="fs-14 fw-500 text-uppercase dest-subtitle" data-i18n="tour_region_convencion_sub">6 Destinos disponibles</span>
+                            </div>
+                            <div class="destination-hover-overlay position-absolute top-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                <a href="/tours-agency" class="explore-btn text-white fw-600 fs-16 text-decoration-none" data-i18n="tour_explore_btn">Explorar tours</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="view-cuzco" style="display:none;">
+                <div class="row mb-40px">
+                    <div class="col-12">
+                        <button onclick="backToDestinations()" class="btn-volver fw-600 text-dark-gray d-inline-flex align-items-center gap-2 fs-22 border-0 bg-transparent p-0">
+                            <i class="feather icon-feather-arrow-left fs-28"></i>
+                            <span data-i18n="tour_back_to_destinations">Volver a destinos</span>
+                        </button>
+                        <h3 class="fw-700 text-dark-gray mt-15px mb-0 fs-40">
+                            <span data-i18n="tour_heading_in">Tours en</span> <span class="text-base-color" data-i18n="tour_region_cuzco">Cuzco</span>
+                        </h3>
+                    </div>
+                </div>
+                <div class="row row-cols-1 row-cols-xl-3 row-cols-lg-2 row-cols-md-2 justify-content-center align-items-stretch">
+                    
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details2">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours2.png" alt="Machu Picchu">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1599<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1800<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details2" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_machu_picchu">Machu Picchu</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_machu_picchu">Iniciamos con el recojo desde tu alojamiento (centro histórico) rumbo a Ollantaytambo donde haremos una parada especial...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i><span data-i18n="tour_region_cuzco">Cuzco</span></a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_20">20 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours1.png" alt="Valle Sagrado">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1299<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1500<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_valle_sagrado">Valle Sagrado</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_valle_sagrado">6:30 am comenzamos nuestro recorrido. Nuestra primera parada será en el centro artesanal de Chinchero....</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin me-5px"></i>Urubamba</a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_12">12 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details3">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours3.png" alt="Montaña de 7 colores">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1599<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1800<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details3" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_montana_7_colores">Montaña de 7 colores</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_montana_7_colores">Muy temprano nos dirigimos hacia el valle sur donde haremos una parada en Cusipata para poder disfrutar de un delicioso desayuno...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i><span data-i18n="tour_region_cuzco">Cuzco</span></a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_20">20 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details4">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours4.png" alt="Laguna de Humantay">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1099<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1300<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details4" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_laguna_humantay">Laguna de Humantay</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_laguna_humantay">Iniciamos con recojo desde su hotel (centro histórico) entre las 04:00am. Haremos una parada en Mollepata...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i><span data-i18n="tour_region_cuzco">Cuzco</span></a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_24">24 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div id="view-convencion" style="display:none;">
+                <div class="row mb-40px">
+                    <div class="col-12">
+                        <button onclick="backToDestinations()" class="btn-volver fw-600 text-dark-gray d-inline-flex align-items-center gap-2 fs-22 border-0 bg-transparent p-0">
+                            <i class="feather icon-feather-arrow-left fs-28"></i>
+                            <span data-i18n="tour_back_to_destinations">Volver a destinos</span>
+                        </button>
+                        <h3 class="fw-700 text-dark-gray mt-15px mb-0 fs-40">
+                            <span data-i18n="tour_heading_in">Tours en</span> <span class="text-base-color" data-i18n="tour_region_convencion">Convención</span>
+                        </h3>
+                    </div>
+                </div>
+                <div class="row row-cols-1 row-cols-xl-3 row-cols-lg-2 row-cols-md-2 justify-content-center align-items-stretch">
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details2.1">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours5.png" alt="City Tour Quillabamba">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1299<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1500<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details2.1" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_city_quillabamba">City Tour Quillabamba</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_city_quillabamba">Iniciamos a las 08:00 con recojo en hotel o punto de encuentro. Visita a la plazoleta Santa Ana y más...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i>Quillabam..</a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_18">18 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details2.2">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours6.png" alt="Catarata de Illapany">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1499<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1600<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details2.2" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_catarata_illapany">Catarata de Illapany</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_catarata_illapany">Salida a las 08:00 de la mañana desde Quillabamba. Traslado hacia Illapani disfrutando de hermosos paisajes...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i>Illapani</a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_18">18 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details2.3">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours8.png" alt="Catarata del duende">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1199<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1400<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details2.3" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_catarata_duende">Catarata del duende</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_catarata_duende">Una aventura mágica para descubrir la hermosa catarata del duende entre la selva de Convención...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i>Convención</a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_15">15 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details2.4">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours9.png" alt="Termales de Cocalmayo y Zicline">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1399<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1600<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details2.4" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_termales_cocalmayo">Termales de Cocalmayo y Zicline</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_termales_cocalmayo">Disfruta de las aguas termales de Cocalmayo rodeadas de naturaleza y posteriormente la emocionante tirolesa...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i>Cocalmayo</a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_22">22 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details2.5">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours11.png" alt="Catarata de Yanay y Rafting">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_full_day">Full Day</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1499<span class="ms-5px position-relative text-red fs-22 fw-500">s/.1700<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details2.5" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_catarata_yanay">Catarata de Yanay y Rafting</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_catarata_yanay">Aventura completa combinando la visita a la catarata de Yanay con emocionante rafting en el río...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i>Convención</a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_16">16 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-30px d-flex">
+                        <div class="tour-card-inner overflow-hidden border-radius-6px box-shadow-large w-100 d-flex flex-column">
+                            <div class="image" style="height: 220px; overflow: hidden;">
+                                <a href="/tours-details2.6">
+                                    <img class="w-100 h-100" style="object-fit: cover;" src="/images/imagesPage/Tours10.png" alt="Pongo de Mainique">
+                                </a>
+                            </div>
+                            <div class="bg-white p-40px md-p-30px position-relative d-flex flex-column flex-grow-1">
+                                <div class="bg-base-color ps-15px pe-15px fs-14 text-uppercase fw-500 d-inline-block text-white position-absolute right-0px top-0px" data-i18n="card_two_days">2 Días</div>
+                                <div class="fs-24 fw-700 text-dark-gray">
+                                    <span class="text-uppercase d-block fs-14 lh-18 fw-500 text-medium-gray" data-i18n="card_solo">Solo</span>
+                                    s/.1899<span class="ms-5px position-relative text-red fs-22 fw-500">s/.2200<span class="w-100 h-1px position-absolute left-0px top-50 bg-red"></span></span>
+                                </div>
+                                <a href="/tours-details2.6" class="mt-10px fs-18 text-dark-gray fw-600 d-block" data-i18n="tour_pongo_mainique">Pongo de Mainique 2 días</a>
+                                <p class="lh-30 flex-grow-1" style="min-height: 90px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;" data-i18n="desc_pongo_mainique">Expedición de 2 días al imponente Pongo de Mainique, una de las maravillas naturales más espectaculares del Perú...</p>
+                                <div class="d-flex align-items-center pt-20px mt-auto border-top border-color-extra-medium-gray">
+                                    <a href="#" class="fw-600 text-dark-gray me-auto"><i class="feather icon-feather-map-pin fs-17 me-5px"></i>Mainique</a>
+                                    <div class="review-star-icon me-5px">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="fs-14 fw-500 text-uppercase d-inline-block" data-i18n="reviews_28">28 Reseñas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    
+
+        <div class="row text-center"
+            data-anime='{ "translateY": [0, 0], "opacity": [0,1], "duration": 1200, "delay": 100, "staggervalue": 150, "easing": "easeOutQuad" }'>
+            <div class="col-12">
+                <h4 class="alt-font text-dark-gray mb-0 ls-minus-1px fancy-text-style-4">
+                    <span data-i18n="dest_footer_text">Los destinos más populares del mundo para</span> 
+                    <span class="fw-600" data-fancy-text='{ "effect": "wave", "direction": "up", "speed": 10, "string": ["amantes de la montaña.", "amantes de la naturaleza.", "tours independientes."], "duration": 2500 }'></span>
+                </h4>
+            </div>
+        </div>
+    </div>
+</section>
